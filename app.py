@@ -7,7 +7,7 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import Optional
-from backend.tts_engine import TTSEngine
+from tts_engine import TTSEngine
 
 app = FastAPI(title="Interview Prep TTS")
 
@@ -18,16 +18,17 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Project base directory
-BASE_DIR = Path(__file__).parent.parent
-QUESTIONS_FILE = BASE_DIR / "backend" / "questions.json"
+# Project base directory is now the directory containing this app.py
+BASE_DIR = Path(__file__).parent
+QUESTIONS_FILE = BASE_DIR / "questions.json"
 CACHE_DIR = BASE_DIR / "audio_cache"
-FRONTEND_DIR = BASE_DIR / "frontend"
 
 # Initialize TTS Engine
 tts_engine = TTSEngine(base_dir=str(BASE_DIR))
 
 # Mount audio cache to serve generated wav files
+# Ensure the cache dir exists
+CACHE_DIR.mkdir(parents=True, exist_ok=True)
 app.mount("/audio", StaticFiles(directory=str(CACHE_DIR)), name="audio")
 
 class TTSRequest(BaseModel):
@@ -62,6 +63,3 @@ def generate_tts(req: TTSRequest):
         return {"status": "success", "audio_url": f"/audio/{filename}"}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
-
-# Mount frontend as root last
-app.mount("/", StaticFiles(directory=str(FRONTEND_DIR), html=True), name="frontend")
