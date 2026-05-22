@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+TTS
+pydantic
+transformers<4.48.0

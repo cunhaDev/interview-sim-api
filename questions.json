@@ -1,0 +1,1124 @@
+[
+  {
+    "id": 1,
+    "question": "What is Singleton?",
+    "answer": "Singleton is a design pattern that ensures a single global instance of a class. Example: DatabaseConnection.getInstance() reuses the same connection.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 2,
+    "question": "What is the purpose of the Singleton pattern?",
+    "answer": "The Singleton pattern ensures that only one instance of a class exists during the application's lifecycle and provides a global access point to it.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 3,
+    "question": "What is Factory Method?",
+    "answer": "Factory Method is a design pattern that creates objects without exposing the instantiation logic. Example: NotificationFactory returns EmailNotification or SMSNotification.",
+    "voice": "Clint_Eastwood CC3.wav"
+  },
+  {
+    "id": 4,
+    "question": "Why use the Factory Method pattern?",
+    "answer": "The Factory Method pattern helps decouple object creation from business logic, making the code more flexible and easier to maintain.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 5,
+    "question": "What is Abstract Factory?",
+    "answer": "Abstract Factory is a design pattern that creates families of related objects. Example: a UI factory creates WindowsButton and WindowsCheckbox.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 6,
+    "question": "What is the difference between Factory Method and Abstract Factory?",
+    "answer": "Factory Method creates a single type of object, while Abstract Factory creates families of related objects.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 7,
+    "question": "What is the Observer pattern?",
+    "answer": "Observer is a design pattern where an object notifies multiple dependents when its state changes. Example: the system sends updates to subscribed users.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 8,
+    "question": "Where is the Observer pattern commonly used?",
+    "answer": "The Observer pattern is commonly used in event systems, notifications, messaging systems, and reactive programming.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 9,
+    "question": "What is the Strategy pattern?",
+    "answer": "Strategy is a design pattern that allows changing algorithms at runtime. Example: choosing payment by credit card or bank slip.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 10,
+    "question": "Why is the Strategy pattern useful?",
+    "answer": "The Strategy pattern helps avoid large conditional blocks by encapsulating algorithms into separate classes.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 11,
+    "question": "What is the Decorator pattern?",
+    "answer": "Decorator is a design pattern that adds functionalities to an object without changing the original class. Example: a basic coffee can receive extra milk or chocolate.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 12,
+    "question": "What problem does the Decorator pattern solve?",
+    "answer": "The Decorator pattern allows behavior extension dynamically without modifying existing code.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 13,
+    "question": "What is the Adapter pattern?",
+    "answer": "Adapter is a design pattern that converts incompatible interfaces to work together. Example: integrating an old API with a new system using an adapter.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 14,
+    "question": "Why use the Adapter pattern?",
+    "answer": "The Adapter pattern allows legacy systems or incompatible components to communicate without changing their original code.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 15,
+    "question": "What is Clean Architecture?",
+    "answer": "Clean Architecture organizes the system into layers, with business rules at the center, independent of frameworks and databases. Example: changing the database without changing the domain.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 16,
+    "question": "What is the main benefit of Clean Architecture?",
+    "answer": "The main benefit of Clean Architecture is separating business logic from external concerns such as databases and frameworks.",
+    "voice": "male_03.wav"
+  },
+  {
+    "id": 17,
+    "question": "What is Hexagonal Architecture?",
+    "answer": "Hexagonal Architecture, also known as Ports & Adapters, is an architecture where the application core communicates through ports/interfaces and external adapters. Example: using one adapter for a REST API and another for the database.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 18,
+    "question": "What problem does Hexagonal Architecture solve?",
+    "answer": "Hexagonal Architecture reduces coupling between the business logic and external systems, improving maintainability and testability.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 19,
+    "question": "What is Package-by-feature?",
+    "answer": "Package-by-feature organizes folders by feature instead of technical type. Example: users/, orders/, and payments/, each one with controller, service, and repository.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 20,
+    "question": "Why is Package-by-feature useful?",
+    "answer": "Package-by-feature improves modularity and makes the project easier to navigate and maintain.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 21,
+    "question": "What is MVC?",
+    "answer": "MVC stands for Model, View, and Controller. It separates responsibilities in an application. Example: the Controller receives the request, the Model processes the data, and the View displays the response.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 22,
+    "question": "What is the responsibility of the Controller in MVC?",
+    "answer": "The Controller handles user requests, coordinates the application flow, and communicates with the Model and View.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 23,
+    "question": "What is DRY?",
+    "answer": "DRY stands for Don't Repeat Yourself. It avoids code duplication by centralizing reusable logic. Example: creating a calculateTax() function used in multiple modules.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 24,
+    "question": "Why is the DRY principle important?",
+    "answer": "The DRY principle improves maintainability by reducing duplicated code and minimizing inconsistencies.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 25,
+    "question": "What is KISS?",
+    "answer": "KISS stands for Keep It Simple, Stupid. It promotes simple and easy-to-understand solutions. Example: using a clear if/else instead of an unnecessarily complex architecture.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 26,
+    "question": "Why should developers follow the KISS principle?",
+    "answer": "Following the KISS principle makes systems easier to understand, maintain, and debug.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 27,
+    "question": "What is YAGNI?",
+    "answer": "YAGNI stands for You Ain't Gonna Need It. It means developers should not implement something before it is really needed. Example: avoiding creating a reports module without a current demand.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 28,
+    "question": "What is the benefit of following YAGNI?",
+    "answer": "YAGNI helps avoid unnecessary complexity, wasted effort, and overengineering.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 29,
+    "question": "What is SOLID?",
+    "answer": "SOLID is a set of five object-oriented design principles that make code more flexible, reusable, and easier to maintain.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 30,
+    "question": "What is the Single Responsibility Principle?",
+    "answer": "The Single Responsibility Principle states that a class should have only one reason to change. Example: InvoiceCalculator calculates values, while InvoiceEmailSender sends emails.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 31,
+    "question": "What is the Open/Closed Principle?",
+    "answer": "The Open/Closed Principle states that software entities should be open for extension but closed for modification. Example: adding PixPayment without changing existing payment classes.",
+    "voice": "female_06.wav"
+  },
+  {
+    "id": 32,
+    "question": "What is the Liskov Substitution Principle?",
+    "answer": "The Liskov Substitution Principle states that subclasses should be replaceable for their base classes without breaking the system. Example: a Dog can replace an Animal.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 33,
+    "question": "What is the Interface Segregation Principle?",
+    "answer": "The Interface Segregation Principle states that clients should not depend on methods they do not use. Example: creating separate Developer and Chef interfaces instead of a generic Worker interface.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 34,
+    "question": "What is the Dependency Inversion Principle?",
+    "answer": "The Dependency Inversion Principle states that high-level modules should depend on abstractions, not concrete implementations. Example: OrderService depends on the PaymentGateway interface.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 35,
+    "question": "What is Defensive Programming?",
+    "answer": "Defensive Programming is the practice of writing code expecting errors, invalid inputs, and unexpected behavior. Example: validating null values, limits, and exceptions before processing data.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 36,
+    "question": "Why is Defensive Programming important?",
+    "answer": "Defensive Programming improves system reliability, prevents unexpected failures, and makes applications more robust.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 37,
+    "question": "What are Unit Tests?",
+    "answer": "Unit tests check small parts of the code, like methods or classes. Example: testing if calculateDiscount() returns the correct value.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 38,
+    "question": "Why are Unit Tests important?",
+    "answer": "Unit tests help find bugs early and make the code safer to change.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 39,
+    "question": "What are Integration Tests?",
+    "answer": "Integration tests check communication between modules or services. Example: verifying if the API saves data correctly in the database.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 40,
+    "question": "What are System Tests?",
+    "answer": "System tests check the full system with real user actions. Example: a user logs in, buys a product, and receives confirmation.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 41,
+    "question": "What are Acceptance Tests?",
+    "answer": "Acceptance tests validate if business requirements are correct. Example: the client checks if registration sends an email after signup.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 42,
+    "question": "What is TDD?",
+    "answer": "TDD means Test-Driven Development. First, you write the test, then you write the code. Example: creating a login test before implementing login.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 43,
+    "question": "What is Mocking?",
+    "answer": "Mocking simulates external dependencies in tests. Example: a fake payment API used during testing.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 44,
+    "question": "What is Stubbing?",
+    "answer": "Stubbing returns fixed responses in tests. Example: a stub returns a fixed payment response.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 45,
+    "question": "What is Git?",
+    "answer": "Git is a version control system that saves code history using commits and branches.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 46,
+    "question": "What is a commit in Git?",
+    "answer": "A commit saves code changes in the repository history.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 47,
+    "question": "What is a branch in Git?",
+    "answer": "A branch is a separate line of development used to work on features safely.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 48,
+    "question": "What is Git merge?",
+    "answer": "Merge combines changes from one branch into another branch.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 49,
+    "question": "What is Git rebase?",
+    "answer": "Rebase reorganizes commits to create a cleaner and linear history.",
+    "voice": "female_06.wav"
+  },
+  {
+    "id": 50,
+    "question": "What is GitFlow?",
+    "answer": "GitFlow is a branching model with main, develop, feature, release, and hotfix branches.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 51,
+    "question": "What is Trunk Based Development?",
+    "answer": "Trunk Based Development means developers integrate small changes frequently into the main branch.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 52,
+    "question": "What is a Pull Request?",
+    "answer": "A Pull Request is used to review and discuss code changes before merging.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 53,
+    "question": "What are Feature Flags?",
+    "answer": "Feature Flags enable or disable features without a new deploy. Example: releasing checkout only to 10% of users.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 54,
+    "question": "What are Canary Releases?",
+    "answer": "Canary Releases send a new version to a small group of users before full release.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 55,
+    "question": "What is Database Normalization?",
+    "answer": "Normalization organizes data and reduces duplication in the database.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 56,
+    "question": "What is Database Denormalization?",
+    "answer": "Denormalization duplicates some data to improve reading performance.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 57,
+    "question": "What is a Primary Key?",
+    "answer": "A Primary Key identifies a unique record in a table.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 58,
+    "question": "What is a Foreign Key?",
+    "answer": "A Foreign Key creates a relationship between two tables.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 59,
+    "question": "What are Database Indexes?",
+    "answer": "Indexes improve search speed in database queries.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 60,
+    "question": "What is a View in a database?",
+    "answer": "A View is a saved query that works like a virtual table.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 61,
+    "question": "What is a Stored Procedure?",
+    "answer": "A Stored Procedure is database code that executes business logic.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 62,
+    "question": "What is the OSI Model?",
+    "answer": "The OSI Model organizes network communication into layers.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 63,
+    "question": "What is TCP/IP?",
+    "answer": "TCP/IP is a network model used for internet communication.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 64,
+    "question": "What is HTTP?",
+    "answer": "HTTP is a protocol used for web communication.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 65,
+    "question": "What is HTTPS?",
+    "answer": "HTTPS is HTTP with TLS encryption for secure communication.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 66,
+    "question": "What are WebSockets?",
+    "answer": "WebSockets keep a real-time two-way connection between client and server.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 67,
+    "question": "What is a RESTful API?",
+    "answer": "A RESTful API uses HTTP methods like GET and POST to manage resources.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 68,
+    "question": "What is SOAP?",
+    "answer": "SOAP is a web service protocol based on XML and strict contracts.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 69,
+    "question": "What is GraphQL?",
+    "answer": "GraphQL allows clients to request exactly the data they need.",
+    "voice": "Clint_Eastwood CC3.wav"
+  },
+  {
+    "id": 70,
+    "question": "What is SSL/TLS?",
+    "answer": "SSL/TLS encrypts network communication for security.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 71,
+    "question": "What is a VPN?",
+    "answer": "A VPN creates a secure private connection over the internet.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 72,
+    "question": "What is a Firewall?",
+    "answer": "A Firewall filters network traffic and blocks unauthorized access.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 73,
+    "question": "What is Rate Limiting?",
+    "answer": "Rate Limiting controls the number of requests to prevent abuse.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 74,
+    "question": "What is Continuous Integration (CI)?",
+    "answer": "Continuous Integration automatically runs builds and tests after code changes.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 75,
+    "question": "What is Continuous Delivery (CD)?",
+    "answer": "Continuous Delivery automates deployments to environments safely and quickly.",
+    "voice": "male_03.wav"
+  },
+  {
+    "id": 76,
+    "question": "What is Docker?",
+    "answer": "Docker packages applications and dependencies into portable containers.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 77,
+    "question": "What is a Container?",
+    "answer": "A Container is an isolated environment that runs an application with its dependencies.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 78,
+    "question": "What is Kubernetes?",
+    "answer": "Kubernetes manages containers with scaling and high availability.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 79,
+    "question": "What is Monitoring?",
+    "answer": "Monitoring checks system health and performance.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 80,
+    "question": "What is Logging?",
+    "answer": "Logging records system events and errors for analysis.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 81,
+    "question": "What is Quick Sort?",
+    "answer": "Quick Sort is a sorting algorithm that partitions elements into smaller groups.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 82,
+    "question": "What is Merge Sort?",
+    "answer": "Merge Sort divides data into smaller parts and merges them in order.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 83,
+    "question": "What is Binary Search?",
+    "answer": "Binary Search finds elements quickly in a sorted array.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 84,
+    "question": "What is BFS?",
+    "answer": "BFS stands for Breadth-First Search and explores graph nodes level by level.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 85,
+    "question": "What is DFS?",
+    "answer": "DFS stands for Depth-First Search and explores graph paths deeply before returning.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 86,
+    "question": "What is a List?",
+    "answer": "A List is a data structure that stores elements in sequence.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 87,
+    "question": "What is a Stack?",
+    "answer": "A Stack uses the LIFO rule, where the last item added is the first removed.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 88,
+    "question": "What is a Queue?",
+    "answer": "A Queue uses the FIFO rule, where the first item added is the first removed.",
+    "voice": "male_03.wav"
+  },
+  {
+    "id": 89,
+    "question": "What is Big O notation?",
+    "answer": "Big O measures the performance of algorithms as input size grows.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 90,
+    "question": "What is a Binary Tree?",
+    "answer": "A Binary Tree is a hierarchical structure where each node can have two children.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 91,
+    "question": "What is an AVL Tree?",
+    "answer": "An AVL Tree is a self-balanced binary tree.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 92,
+    "question": "What is a B-Tree?",
+    "answer": "A B-Tree is a balanced tree structure commonly used in databases.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 93,
+    "question": "What is a Graph?",
+    "answer": "A Graph is a structure with nodes and connections called edges.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 94,
+    "question": "What is Dijkstra's Algorithm?",
+    "answer": "Dijkstra's Algorithm finds the shortest path between nodes in a graph.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 95,
+    "question": "What are Higher-Order Functions?",
+    "answer": "Higher-order functions are functions that receive other functions as parameters or return functions.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 96,
+    "question": "What is Immutability?",
+    "answer": "Immutability means data cannot change after creation.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 97,
+    "question": "Why is Immutability useful?",
+    "answer": "Immutability helps avoid bugs and makes concurrent code safer.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 98,
+    "question": "What is Lazy Evaluation?",
+    "answer": "Lazy evaluation delays execution until the value is really needed.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 99,
+    "question": "What is map in Functional Programming?",
+    "answer": "Map transforms elements in a collection into new values.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 100,
+    "question": "What is filter in Functional Programming?",
+    "answer": "Filter selects elements from a collection using a condition.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 101,
+    "question": "What is reduce in Functional Programming?",
+    "answer": "Reduce combines collection elements into a single result.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 102,
+    "question": "What is OWASP Top Ten?",
+    "answer": "OWASP Top Ten is a list of the most common web security risks.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 103,
+    "question": "What is XSS?",
+    "answer": "XSS means Cross-Site Scripting. It happens when malicious scripts run in a user's browser.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 104,
+    "question": "How can XSS be prevented?",
+    "answer": "XSS can be prevented with input validation and output escaping.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 105,
+    "question": "What is CSRF?",
+    "answer": "CSRF means Cross-Site Request Forgery. It tricks users into sending unwanted requests.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 106,
+    "question": "How can CSRF be prevented?",
+    "answer": "CSRF can be prevented with CSRF tokens and secure authentication.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 107,
+    "question": "What is SQL Injection?",
+    "answer": "SQL Injection is an attack where malicious SQL code is inserted into queries.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 108,
+    "question": "How can SQL Injection be prevented?",
+    "answer": "SQL Injection can be prevented with prepared statements and parameterized queries.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 109,
+    "question": "What is Authentication?",
+    "answer": "Authentication verifies the identity of a user.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 110,
+    "question": "What is Authorization?",
+    "answer": "Authorization defines what a user can access in the system.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 111,
+    "question": "What is OAuth?",
+    "answer": "OAuth is a protocol for secure authorization between applications.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 112,
+    "question": "What is JWT?",
+    "answer": "JWT stands for JSON Web Token and is used for secure authentication and authorization.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 113,
+    "question": "What is RabbitMQ?",
+    "answer": "RabbitMQ is a message broker used for asynchronous communication between systems.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 114,
+    "question": "What is Kafka?",
+    "answer": "Kafka is a distributed messaging platform for high-volume event streaming.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 115,
+    "question": "What is an API Gateway?",
+    "answer": "An API Gateway manages and routes API requests to services.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 116,
+    "question": "What is an ESB?",
+    "answer": "ESB stands for Enterprise Service Bus and helps integrate different systems.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 117,
+    "question": "What are Webhooks?",
+    "answer": "Webhooks send automatic HTTP requests when events happen.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 118,
+    "question": "What is Event-Driven Architecture?",
+    "answer": "Event-Driven Architecture uses events to communicate between services.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 119,
+    "question": "What is IntelliJ IDEA?",
+    "answer": "IntelliJ IDEA is an IDE used for Java and Kotlin development.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 120,
+    "question": "What is Visual Studio Code?",
+    "answer": "Visual Studio Code is a lightweight code editor for many programming languages.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 121,
+    "question": "What is Maven?",
+    "answer": "Maven is a build and dependency management tool for Java projects.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 122,
+    "question": "What is Gradle?",
+    "answer": "Gradle is a build automation tool used in Java and Kotlin projects.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 123,
+    "question": "What is SonarQube?",
+    "answer": "SonarQube is a static code analysis tool that checks code quality and security.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 124,
+    "question": "What is ESLint?",
+    "answer": "ESLint is a static analysis tool for finding problems in JavaScript code.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 125,
+    "question": "What is the difference between StringBuffer and StringBuilder?",
+    "answer": "StringBuffer is thread-safe and synchronized, while StringBuilder is faster but not thread-safe.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 126,
+    "question": "When should StringBuilder be used?",
+    "answer": "StringBuilder should be used in single-threaded applications for better performance.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 127,
+    "question": "When should StringBuffer be used?",
+    "answer": "StringBuffer should be used in multi-threaded environments where thread safety is needed.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 128,
+    "question": "What is the String Pool in Java?",
+    "answer": "The String Pool is a memory area where Java stores reusable string literals.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 129,
+    "question": "Why does Java use a String Pool?",
+    "answer": "Java uses the String Pool to save memory and improve performance.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 130,
+    "question": "What is Heap Memory?",
+    "answer": "Heap memory stores objects and shared application data.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 131,
+    "question": "What is Stack Memory?",
+    "answer": "Stack memory stores method calls and local variables.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 132,
+    "question": "What is Garbage Collection?",
+    "answer": "Garbage Collection automatically removes unused objects from memory.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 133,
+    "question": "What is Variable Scope?",
+    "answer": "Variable scope defines where a variable can be accessed in the code.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 134,
+    "question": "What is the lifecycle of an object in Java?",
+    "answer": "An object is created in memory, used by the application, and later removed by Garbage Collection.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 135,
+    "question": "What is a List in Java?",
+    "answer": "A List is a collection that stores ordered elements and allows duplicates.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 136,
+    "question": "What is a Set in Java?",
+    "answer": "A Set is a collection that does not allow duplicate elements.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 137,
+    "question": "What is a Map in Java?",
+    "answer": "A Map stores data as key-value pairs.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 138,
+    "question": "What is a Stack data structure?",
+    "answer": "A Stack follows the LIFO rule, where the last item added is the first removed.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 139,
+    "question": "What is a Queue data structure?",
+    "answer": "A Queue follows the FIFO rule, where the first item added is the first removed.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 140,
+    "question": "What is a Tree data structure?",
+    "answer": "A Tree is a hierarchical structure with parent and child nodes.",
+    "voice": "female_02.wav"
+  },
+  {
+    "id": 141,
+    "question": "What is a Graph data structure?",
+    "answer": "A Graph is a structure with nodes connected by edges.",
+    "voice": "male_02.wav"
+  },
+  {
+    "id": 142,
+    "question": "What is Concurrency?",
+    "answer": "Concurrency means multiple tasks can run at the same time.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 143,
+    "question": "What is Multithreading?",
+    "answer": "Multithreading allows multiple threads to execute concurrently in an application.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 144,
+    "question": "What is a Deadlock?",
+    "answer": "A Deadlock happens when threads wait forever for each other.",
+    "voice": "Clint_Eastwood CC3.wav"
+  },
+  {
+    "id": 145,
+    "question": "What is a Livelock?",
+    "answer": "A Livelock happens when threads keep reacting to each other but make no progress.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 146,
+    "question": "What is Starvation in concurrency?",
+    "answer": "Starvation happens when a thread never gets enough resources to execute.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 147,
+    "question": "What are synchronization tools in Java?",
+    "answer": "Synchronization tools help control access to shared resources between threads.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 148,
+    "question": "What is a Monolith architecture?",
+    "answer": "A Monolith is an application where all features are in one single system.",
+    "voice": "Clint_Eastwood CC3.wav"
+  },
+  {
+    "id": 149,
+    "question": "What are the advantages of a Monolith?",
+    "answer": "Monoliths are simpler to develop, test, and deploy in small projects.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 150,
+    "question": "What are the disadvantages of a Monolith?",
+    "answer": "Monoliths can become hard to scale and maintain as the system grows.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 151,
+    "question": "What are Microservices?",
+    "answer": "Microservices are small independent services that work together in a distributed system.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 152,
+    "question": "What are the advantages of Microservices?",
+    "answer": "Microservices improve scalability, flexibility, and independent deployments.",
+    "voice": "Clint_Eastwood CC3.wav"
+  },
+  {
+    "id": 153,
+    "question": "What are the disadvantages of Microservices?",
+    "answer": "Microservices increase system complexity and communication management.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 154,
+    "question": "What is the difference between Monolith and Microservices?",
+    "answer": "A Monolith is one single application, while Microservices split the system into smaller independent services.",
+    "voice": "female_06.wav"
+  },
+  {
+    "id": 155,
+    "question": "What is REST communication?",
+    "answer": "REST is a communication style using HTTP methods like GET, POST, PUT, and DELETE.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 156,
+    "question": "What is gRPC?",
+    "answer": "gRPC is a fast communication framework that uses Protocol Buffers for data exchange.",
+    "voice": "female_06.wav"
+  },
+  {
+    "id": 157,
+    "question": "What are message-based communications?",
+    "answer": "Message-based communication uses queues or brokers to exchange messages asynchronously.",
+    "voice": "arnold.wav"
+  },
+  {
+    "id": 158,
+    "question": "When should messaging systems be used?",
+    "answer": "Messaging systems are useful for asynchronous communication and distributed systems.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 159,
+    "question": "What is Fault Tolerance?",
+    "answer": "Fault Tolerance is the ability of a system to continue working even when failures happen.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 160,
+    "question": "What is Resilience in distributed systems?",
+    "answer": "Resilience is the ability of a system to recover quickly from failures.",
+    "voice": "female_06.wav"
+  },
+  {
+    "id": 161,
+    "question": "Why is Resilience important?",
+    "answer": "Resilience helps maintain system availability and stability during failures.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 162,
+    "question": "What is Monitoring?",
+    "answer": "Monitoring tracks system health, performance, and availability.",
+    "voice": "Sophie_Anderson CC3.wav"
+  },
+  {
+    "id": 163,
+    "question": "What is Logging?",
+    "answer": "Logging records events and errors to help analyze system behavior.",
+    "voice": "female_03.wav"
+  },
+  {
+    "id": 164,
+    "question": "Why are logs important in distributed systems?",
+    "answer": "Logs help identify problems, debug errors, and monitor system activities.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 165,
+    "question": "What is a Circuit Breaker pattern?",
+    "answer": "Circuit Breaker is a design pattern that stops requests temporarily when a service is failing.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 166,
+    "question": "Why is Circuit Breaker useful?",
+    "answer": "Circuit Breaker prevents system overload and improves resilience during failures.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 167,
+    "question": "How does a Circuit Breaker work?",
+    "answer": "A Circuit Breaker monitors failures and blocks requests when the error limit is reached.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 168,
+    "question": "Do you know Design Patterns?",
+    "answer": "Yes. Design Patterns are common solutions for recurring software design problems.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 169,
+    "question": "What are Design Patterns?",
+    "answer": "Design Patterns are reusable solutions used to solve common software problems.",
+    "voice": "female_01.wav"
+  },
+  {
+    "id": 170,
+    "question": "Can you explain the Singleton pattern?",
+    "answer": "Singleton is a pattern that ensures only one instance of a class exists in the application.",
+    "voice": "male_01.wav"
+  },
+  {
+    "id": 171,
+    "question": "Have you used Singleton before?",
+    "answer": "Yes. Singleton is commonly used for shared resources like database connections or configuration managers.",
+    "voice": "David_Attenborough CC3.wav"
+  },
+  {
+    "id": 172,
+    "question": "What is the Factory Method pattern?",
+    "answer": "Factory Method creates objects without exposing the object creation logic.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 173,
+    "question": "Why would you use Factory Method?",
+    "answer": "Factory Method helps reduce coupling and makes the code easier to extend.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 174,
+    "question": "What is the Abstract Factory pattern?",
+    "answer": "Abstract Factory creates families of related objects.",
+    "voice": "James_Earl_Jones CC3.wav"
+  },
+  {
+    "id": 175,
+    "question": "Can you give an example of Abstract Factory?",
+    "answer": "A UI factory can create WindowsButton and WindowsCheckbox objects together.",
+    "voice": "male_04.wav"
+  },
+  {
+    "id": 176,
+    "question": "What is the Observer pattern?",
+    "answer": "Observer allows one object to notify many dependent objects when changes happen.",
+    "voice": "Clint_Eastwood CC3 (enhanced).wav"
+  },
+  {
+    "id": 177,
+    "question": "Where is the Observer pattern used?",
+    "answer": "Observer is used in event systems, notifications, and messaging systems.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 178,
+    "question": "What is the Strategy pattern?",
+    "answer": "Strategy allows changing algorithms or behaviors at runtime.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 179,
+    "question": "Can you give an example of the Strategy pattern?",
+    "answer": "A payment system can switch between credit card, Pix, or PayPal strategies.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 180,
+    "question": "What is the Decorator pattern?",
+    "answer": "Decorator adds new functionalities to an object without changing its original class.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 181,
+    "question": "Can you explain the Adapter pattern?",
+    "answer": "Adapter converts incompatible interfaces so different systems can work together.",
+    "voice": "Morgan_Freeman CC3.wav"
+  },
+  {
+    "id": 182,
+    "question": "Why are Design Patterns important?",
+    "answer": "Design Patterns improve code organization, maintainability, and reusability.",
+    "voice": "male_05.wav"
+  },
+  {
+    "id": 183,
+    "question": "What is the difference between Factory Method and Abstract Factory?",
+    "answer": "Factory Method creates one object, while Abstract Factory creates families of related objects.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 184,
+    "question": "Which Design Pattern do you use the most?",
+    "answer": "I usually use Strategy, Factory, and Observer patterns in backend applications.",
+    "voice": "female_07.wav"
+  },
+  {
+    "id": 185,
+    "question": "What problems can Design Patterns solve?",
+    "answer": "Design Patterns help solve problems related to object creation, communication, and code structure.",
+    "voice": "female_05.wav"
+  },
+  {
+    "id": 186,
+    "question": "Do Design Patterns improve scalability?",
+    "answer": "Yes. Design Patterns can improve scalability and flexibility in software systems.",
+    "voice": "female_04.wav"
+  },
+  {
+    "id": 187,
+    "question": "What is your experience with Design Patterns?",
+    "answer": "I have experience using Design Patterns in Java applications to improve code quality and maintainability.",
+    "voice": "Sophie_Anderson CC3.wav"
+  }
+]
